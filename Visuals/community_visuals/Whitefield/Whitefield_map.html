@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7939f501992cc0d8936dc04c4177bf96 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_7939f501992cc0d8936dc04c4177bf96" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_7939f501992cc0d8936dc04c4177bf96 = L.map(
+                "map_7939f501992cc0d8936dc04c4177bf96",
+                {
+                    center: [12.997501650724637, 77.76029821014494],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 14,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_60efe3f6fd130771a4d79f141f6ac77b = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_60efe3f6fd130771a4d79f141f6ac77b.addTo(map_7939f501992cc0d8936dc04c4177bf96);
+        
+    
+            var marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_3f90a2425e9bb794253af27c875103b8 = L.marker(
+                [12.9968841, 77.7612995],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_d037fc174629f030f6287cc201ec3131 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ca7f628c73437bb7445f61888136eb3f = $(`<div id="html_ca7f628c73437bb7445f61888136eb3f" style="width: 100.0%; height: 100.0%;">Punjab National Bank ATM<br/>Other</div>`)[0];
+                popup_d037fc174629f030f6287cc201ec3131.setContent(html_ca7f628c73437bb7445f61888136eb3f);
+            
+        
+
+        marker_3f90a2425e9bb794253af27c875103b8.bindPopup(popup_d037fc174629f030f6287cc201ec3131)
+        ;
+
+        
+    
+    
+            var marker_9be81ddf389d22d2a390fb67b1d7850f = L.marker(
+                [12.995384, 77.7574684],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_0f3fe76f76177f028f976b39cb124d5f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8229c88979531fd669fbb8bf65f030ba = $(`<div id="html_8229c88979531fd669fbb8bf65f030ba" style="width: 100.0%; height: 100.0%;">Kadugodi Police Station<br/>Other</div>`)[0];
+                popup_0f3fe76f76177f028f976b39cb124d5f.setContent(html_8229c88979531fd669fbb8bf65f030ba);
+            
+        
+
+        marker_9be81ddf389d22d2a390fb67b1d7850f.bindPopup(popup_0f3fe76f76177f028f976b39cb124d5f)
+        ;
+
+        
+    
+    
+            var marker_a5e4b9ec0c9a0c7c6e83a26c4c98b595 = L.marker(
+                [12.9964249, 77.7649169],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_e1aef4f11a6ed873a10e47c9f2eece95 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f036b0b250c50e2f55bf542a5a06c38a = $(`<div id="html_f036b0b250c50e2f55bf542a5a06c38a" style="width: 100.0%; height: 100.0%;">P K Store<br/>Food & Grocery</div>`)[0];
+                popup_e1aef4f11a6ed873a10e47c9f2eece95.setContent(html_f036b0b250c50e2f55bf542a5a06c38a);
+            
+        
+
+        marker_a5e4b9ec0c9a0c7c6e83a26c4c98b595.bindPopup(popup_e1aef4f11a6ed873a10e47c9f2eece95)
+        ;
+
+        
+    
+    
+            var marker_c876bbbbf413afd6734bb3840380cfd3 = L.marker(
+                [12.9992982, 77.7575636],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_d80a5b6771638c6b1e76f7c644fb67de = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f029702037385db52893071498462adb = $(`<div id="html_f029702037385db52893071498462adb" style="width: 100.0%; height: 100.0%;">Tele Rad RX DX Health care Pvt Ltd<br/>Healthcare & Wellness</div>`)[0];
+                popup_d80a5b6771638c6b1e76f7c644fb67de.setContent(html_f029702037385db52893071498462adb);
+            
+        
+
+        marker_c876bbbbf413afd6734bb3840380cfd3.bindPopup(popup_d80a5b6771638c6b1e76f7c644fb67de)
+        ;
+
+        
+    
+    
+            var marker_df16755560c3989ecea9b011c4ad6284 = L.marker(
+                [12.9967611, 77.7591252],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_61d9951d42893d94d239e12cbc844dd1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28664ef06caceaa5280c511c4edfce0f = $(`<div id="html_28664ef06caceaa5280c511c4edfce0f" style="width: 100.0%; height: 100.0%;">New Life Hospital bangalore<br/>Healthcare & Wellness</div>`)[0];
+                popup_61d9951d42893d94d239e12cbc844dd1.setContent(html_28664ef06caceaa5280c511c4edfce0f);
+            
+        
+
+        marker_df16755560c3989ecea9b011c4ad6284.bindPopup(popup_61d9951d42893d94d239e12cbc844dd1)
+        ;
+
+        
+    
+    
+            var marker_807c67772a6702d02a54f4539a612cb4 = L.marker(
+                [12.9995492, 77.7571949],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_875aa858b07ca681053977c949214eab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_24116b7199d7ff68751e46b545423764 = $(`<div id="html_24116b7199d7ff68751e46b545423764" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_875aa858b07ca681053977c949214eab.setContent(html_24116b7199d7ff68751e46b545423764);
+            
+        
+
+        marker_807c67772a6702d02a54f4539a612cb4.bindPopup(popup_875aa858b07ca681053977c949214eab)
+        ;
+
+        
+    
+    
+            var marker_e382b5edc9617d436fd54b7c83d4ce56 = L.marker(
+                [12.9957425, 77.7578469],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_8e756f24946325c13d1f75bffc014c6e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c0cb8f0e6bc77977d475a20c05a2ad21 = $(`<div id="html_c0cb8f0e6bc77977d475a20c05a2ad21" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_8e756f24946325c13d1f75bffc014c6e.setContent(html_c0cb8f0e6bc77977d475a20c05a2ad21);
+            
+        
+
+        marker_e382b5edc9617d436fd54b7c83d4ce56.bindPopup(popup_8e756f24946325c13d1f75bffc014c6e)
+        ;
+
+        
+    
+    
+            var marker_cf8dcfbc5aaeb5a6b6f334c6a01c7acb = L.marker(
+                [12.9954341, 77.7577583],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_f6e48bb5bfc07d5ae8446dbf917aa84f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e082366f86aa05ecddf573725b50994b = $(`<div id="html_e082366f86aa05ecddf573725b50994b" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_f6e48bb5bfc07d5ae8446dbf917aa84f.setContent(html_e082366f86aa05ecddf573725b50994b);
+            
+        
+
+        marker_cf8dcfbc5aaeb5a6b6f334c6a01c7acb.bindPopup(popup_f6e48bb5bfc07d5ae8446dbf917aa84f)
+        ;
+
+        
+    
+    
+            var marker_bafaa7acada290d7786e2c33289eca67 = L.marker(
+                [12.9958157, 77.757871],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_181415d35f1eb969a335171547e33f39 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7d33e7760cd29d7c9b4826db9ddd3c2f = $(`<div id="html_7d33e7760cd29d7c9b4826db9ddd3c2f" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_181415d35f1eb969a335171547e33f39.setContent(html_7d33e7760cd29d7c9b4826db9ddd3c2f);
+            
+        
+
+        marker_bafaa7acada290d7786e2c33289eca67.bindPopup(popup_181415d35f1eb969a335171547e33f39)
+        ;
+
+        
+    
+    
+            var marker_e3f869ada4b3256ee9ad63a5340d144b = L.marker(
+                [12.995834, 77.7576041],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_b88cdcb4841254c3b29477eed9b872ae = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c5199e4348fa737ecaf0f43171046bf1 = $(`<div id="html_c5199e4348fa737ecaf0f43171046bf1" style="width: 100.0%; height: 100.0%;">Veterinary Dispensary<br/>Other</div>`)[0];
+                popup_b88cdcb4841254c3b29477eed9b872ae.setContent(html_c5199e4348fa737ecaf0f43171046bf1);
+            
+        
+
+        marker_e3f869ada4b3256ee9ad63a5340d144b.bindPopup(popup_b88cdcb4841254c3b29477eed9b872ae)
+        ;
+
+        
+    
+    
+            var marker_9d601cf96925405988701f76e71d46e0 = L.marker(
+                [12.9965828, 77.7615631],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_066a49e04ba9bd646a15eb341084d88b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b96f05af3add411379db0d072ab9b5c = $(`<div id="html_1b96f05af3add411379db0d072ab9b5c" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_066a49e04ba9bd646a15eb341084d88b.setContent(html_1b96f05af3add411379db0d072ab9b5c);
+            
+        
+
+        marker_9d601cf96925405988701f76e71d46e0.bindPopup(popup_066a49e04ba9bd646a15eb341084d88b)
+        ;
+
+        
+    
+    
+            var marker_b8ed00ac58e969c455ffe6860a84715a = L.marker(
+                [12.9961855, 77.7611339],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_865209fb7f889676a684fbf4372a7db6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7abc6f8f89d44afb9cea21646b8a2376 = $(`<div id="html_7abc6f8f89d44afb9cea21646b8a2376" style="width: 100.0%; height: 100.0%;">Nandini<br/>Other</div>`)[0];
+                popup_865209fb7f889676a684fbf4372a7db6.setContent(html_7abc6f8f89d44afb9cea21646b8a2376);
+            
+        
+
+        marker_b8ed00ac58e969c455ffe6860a84715a.bindPopup(popup_865209fb7f889676a684fbf4372a7db6)
+        ;
+
+        
+    
+    
+            var marker_e5a691292291767c8ff6bbe029fd2e0a = L.marker(
+                [12.9948827, 77.7592215],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_5ee273730af972968ca68f1de294c671 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a3b06d273224d4369093f40583658393 = $(`<div id="html_a3b06d273224d4369093f40583658393" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_5ee273730af972968ca68f1de294c671.setContent(html_a3b06d273224d4369093f40583658393);
+            
+        
+
+        marker_e5a691292291767c8ff6bbe029fd2e0a.bindPopup(popup_5ee273730af972968ca68f1de294c671)
+        ;
+
+        
+    
+    
+            var marker_3d9b4b487bcc451af6a3e36a61cee4da = L.marker(
+                [12.9953218, 77.7588111],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_cae6e49589cdefdd7da1edbe5f171bc1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_323a38bbf775b2728ef7d914f37907e9 = $(`<div id="html_323a38bbf775b2728ef7d914f37907e9" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_cae6e49589cdefdd7da1edbe5f171bc1.setContent(html_323a38bbf775b2728ef7d914f37907e9);
+            
+        
+
+        marker_3d9b4b487bcc451af6a3e36a61cee4da.bindPopup(popup_cae6e49589cdefdd7da1edbe5f171bc1)
+        ;
+
+        
+    
+    
+            var marker_035f0a3d3fe3ae38cc3c6fbe9a03468b = L.marker(
+                [12.9954946, 77.7599158],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_50e3bbb7a1cbf3ee36e48906aece5c95 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4c6b3d5d7abbfe7885182297102f1cf6 = $(`<div id="html_4c6b3d5d7abbfe7885182297102f1cf6" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_50e3bbb7a1cbf3ee36e48906aece5c95.setContent(html_4c6b3d5d7abbfe7885182297102f1cf6);
+            
+        
+
+        marker_035f0a3d3fe3ae38cc3c6fbe9a03468b.bindPopup(popup_50e3bbb7a1cbf3ee36e48906aece5c95)
+        ;
+
+        
+    
+    
+            var marker_45d587947739802fe4cd53b552801f67 = L.marker(
+                [12.9960381, 77.760664],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_590b5621e68202868ab620a4f5be62be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa8fa262130955e0f8890b75725ab52c = $(`<div id="html_aa8fa262130955e0f8890b75725ab52c" style="width: 100.0%; height: 100.0%;">Milk Stall Western Railway Bangalore Division<br/>Other</div>`)[0];
+                popup_590b5621e68202868ab620a4f5be62be.setContent(html_aa8fa262130955e0f8890b75725ab52c);
+            
+        
+
+        marker_45d587947739802fe4cd53b552801f67.bindPopup(popup_590b5621e68202868ab620a4f5be62be)
+        ;
+
+        
+    
+    
+            var marker_b09e65cba5447a5fd9ef852691d7b954 = L.marker(
+                [12.9962277, 77.7606531],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_7cf1c2402dd3b80f6ce06eb2114be43c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5fa16765f238885c7f032f3d98ce33a2 = $(`<div id="html_5fa16765f238885c7f032f3d98ce33a2" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_7cf1c2402dd3b80f6ce06eb2114be43c.setContent(html_5fa16765f238885c7f032f3d98ce33a2);
+            
+        
+
+        marker_b09e65cba5447a5fd9ef852691d7b954.bindPopup(popup_7cf1c2402dd3b80f6ce06eb2114be43c)
+        ;
+
+        
+    
+    
+            var marker_9825b1ccad3bd93afb62414e4ae7185f = L.marker(
+                [12.9964327, 77.7615764],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_46963848a981cd6258022c3b61a72d61 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a7fe4ade495576950e052d65256293a6 = $(`<div id="html_a7fe4ade495576950e052d65256293a6" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_46963848a981cd6258022c3b61a72d61.setContent(html_a7fe4ade495576950e052d65256293a6);
+            
+        
+
+        marker_9825b1ccad3bd93afb62414e4ae7185f.bindPopup(popup_46963848a981cd6258022c3b61a72d61)
+        ;
+
+        
+    
+    
+            var marker_e3e13770964cf333e7168691cfa8ebdd = L.marker(
+                [12.9962659, 77.7606401],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_c97f1d6fee7df41a0b051852e0accf6e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7a6ea5dbb35458ddc52d2454e945eba7 = $(`<div id="html_7a6ea5dbb35458ddc52d2454e945eba7" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_c97f1d6fee7df41a0b051852e0accf6e.setContent(html_7a6ea5dbb35458ddc52d2454e945eba7);
+            
+        
+
+        marker_e3e13770964cf333e7168691cfa8ebdd.bindPopup(popup_c97f1d6fee7df41a0b051852e0accf6e)
+        ;
+
+        
+    
+    
+            var marker_d32f4ae82d735307317b660f0a06a63d = L.marker(
+                [12.996264, 77.7606657],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_f6cb0ea4b4f42d34f89d20df8b3303bc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d60ed59eb312c8a6fea5781155537bc1 = $(`<div id="html_d60ed59eb312c8a6fea5781155537bc1" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_f6cb0ea4b4f42d34f89d20df8b3303bc.setContent(html_d60ed59eb312c8a6fea5781155537bc1);
+            
+        
+
+        marker_d32f4ae82d735307317b660f0a06a63d.bindPopup(popup_f6cb0ea4b4f42d34f89d20df8b3303bc)
+        ;
+
+        
+    
+    
+            var marker_fe43d2af3f6f02f1d097ba0dc1d888b0 = L.marker(
+                [12.9963127, 77.7601258],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_4784b4b9efb230665d0ded6ed7ea768d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_592d995e838052e143583a7ca193e4f1 = $(`<div id="html_592d995e838052e143583a7ca193e4f1" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_4784b4b9efb230665d0ded6ed7ea768d.setContent(html_592d995e838052e143583a7ca193e4f1);
+            
+        
+
+        marker_fe43d2af3f6f02f1d097ba0dc1d888b0.bindPopup(popup_4784b4b9efb230665d0ded6ed7ea768d)
+        ;
+
+        
+    
+    
+            var marker_12c4464a531cb1c5b04fdfca7bc75d93 = L.marker(
+                [12.9957008, 77.7585103],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_9ed85c3cdc0ba2b63c9ef00be7712e70 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e539890e24444bf313e2e3bb6962494 = $(`<div id="html_0e539890e24444bf313e2e3bb6962494" style="width: 100.0%; height: 100.0%;">Kadugodi Bus Station<br/>Other</div>`)[0];
+                popup_9ed85c3cdc0ba2b63c9ef00be7712e70.setContent(html_0e539890e24444bf313e2e3bb6962494);
+            
+        
+
+        marker_12c4464a531cb1c5b04fdfca7bc75d93.bindPopup(popup_9ed85c3cdc0ba2b63c9ef00be7712e70)
+        ;
+
+        
+    
+    
+            var marker_32151751d16e2305606f180138f042fe = L.marker(
+                [12.9956989, 77.7585204],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_4ff8a3c58fbd4fa5df364f7cf0b3dcfc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d116446dfa1a401040d5cdb82e97909b = $(`<div id="html_d116446dfa1a401040d5cdb82e97909b" style="width: 100.0%; height: 100.0%;">Kadugodi Bus Station<br/>Other</div>`)[0];
+                popup_4ff8a3c58fbd4fa5df364f7cf0b3dcfc.setContent(html_d116446dfa1a401040d5cdb82e97909b);
+            
+        
+
+        marker_32151751d16e2305606f180138f042fe.bindPopup(popup_4ff8a3c58fbd4fa5df364f7cf0b3dcfc)
+        ;
+
+        
+    
+    
+            var marker_cc8bab61236851b1ccfc6559c23f9bf5 = L.marker(
+                [12.9983305, 77.758957],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_e7ab2e8d63c17bcbb57902a1506dd6af = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7430eab142ebc0e92c005e03879737f2 = $(`<div id="html_7430eab142ebc0e92c005e03879737f2" style="width: 100.0%; height: 100.0%;">Brindavan Ashram<br/>Other</div>`)[0];
+                popup_e7ab2e8d63c17bcbb57902a1506dd6af.setContent(html_7430eab142ebc0e92c005e03879737f2);
+            
+        
+
+        marker_cc8bab61236851b1ccfc6559c23f9bf5.bindPopup(popup_e7ab2e8d63c17bcbb57902a1506dd6af)
+        ;
+
+        
+    
+    
+            var marker_65ec3433f3036002ba665032e7fb014a = L.marker(
+                [13.0012666, 77.7595963],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_36f63168f125137b01f52867b45ee452 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7217c860cacf8433f9f722f8ec893969 = $(`<div id="html_7217c860cacf8433f9f722f8ec893969" style="width: 100.0%; height: 100.0%;">Sri Sathya Sai Institute of Higher Learning<br/>Other</div>`)[0];
+                popup_36f63168f125137b01f52867b45ee452.setContent(html_7217c860cacf8433f9f722f8ec893969);
+            
+        
+
+        marker_65ec3433f3036002ba665032e7fb014a.bindPopup(popup_36f63168f125137b01f52867b45ee452)
+        ;
+
+        
+    
+    
+            var marker_cabe07b26bf8ab4ee4ec7cb48ad83e53 = L.marker(
+                [12.9942469, 77.7571802],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_fcf4c5f39eebee6ae326a163e6205da5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_774e872443a9f6347fe324f9ab002080 = $(`<div id="html_774e872443a9f6347fe324f9ab002080" style="width: 100.0%; height: 100.0%;">Whitefield Traffic Police Station<br/>Other</div>`)[0];
+                popup_fcf4c5f39eebee6ae326a163e6205da5.setContent(html_774e872443a9f6347fe324f9ab002080);
+            
+        
+
+        marker_cabe07b26bf8ab4ee4ec7cb48ad83e53.bindPopup(popup_fcf4c5f39eebee6ae326a163e6205da5)
+        ;
+
+        
+    
+    
+            var marker_739c4ec68b735449adc499c1115912a1 = L.marker(
+                [12.9968035, 77.7616172],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_ae01a010d0926a5844bff35b16d79ba9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dd306b0f0c3b0e6b8b2be90f3ca972e2 = $(`<div id="html_dd306b0f0c3b0e6b8b2be90f3ca972e2" style="width: 100.0%; height: 100.0%;">Whitefield Station Car Parking<br/>Other</div>`)[0];
+                popup_ae01a010d0926a5844bff35b16d79ba9.setContent(html_dd306b0f0c3b0e6b8b2be90f3ca972e2);
+            
+        
+
+        marker_739c4ec68b735449adc499c1115912a1.bindPopup(popup_ae01a010d0926a5844bff35b16d79ba9)
+        ;
+
+        
+    
+    
+            var marker_d8ce3e465dd9b33f36332b5d42a6cbfe = L.marker(
+                [12.9977877, 77.7640062],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_d8b78e5fe89a39ad69186a7389326d51 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e0cc5e7bec13e6c2411cfa241d05c5e = $(`<div id="html_0e0cc5e7bec13e6c2411cfa241d05c5e" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_d8b78e5fe89a39ad69186a7389326d51.setContent(html_0e0cc5e7bec13e6c2411cfa241d05c5e);
+            
+        
+
+        marker_d8ce3e465dd9b33f36332b5d42a6cbfe.bindPopup(popup_d8b78e5fe89a39ad69186a7389326d51)
+        ;
+
+        
+    
+    
+            var marker_8bd8b64ad94432ea90eaf246a6a0894a = L.marker(
+                [12.9946396, 77.7586587],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_58a9351ffcf5f35faf9edb6284165519 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89db3862c556827ff99b4d19be63f867 = $(`<div id="html_89db3862c556827ff99b4d19be63f867" style="width: 100.0%; height: 100.0%;">Ujjval World School<br/>Other</div>`)[0];
+                popup_58a9351ffcf5f35faf9edb6284165519.setContent(html_89db3862c556827ff99b4d19be63f867);
+            
+        
+
+        marker_8bd8b64ad94432ea90eaf246a6a0894a.bindPopup(popup_58a9351ffcf5f35faf9edb6284165519)
+        ;
+
+        
+    
+    
+            var marker_2319bf45ce880ba905ad0fe65df26a5f = L.marker(
+                [12.9963482, 77.7641548],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_8366006c768bc95651c0ab82fae71558 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_67d75b8294bd5efdc70883dddee47174 = $(`<div id="html_67d75b8294bd5efdc70883dddee47174" style="width: 100.0%; height: 100.0%;">Haji Sir Ismail Sait Masjid<br/>Other</div>`)[0];
+                popup_8366006c768bc95651c0ab82fae71558.setContent(html_67d75b8294bd5efdc70883dddee47174);
+            
+        
+
+        marker_2319bf45ce880ba905ad0fe65df26a5f.bindPopup(popup_8366006c768bc95651c0ab82fae71558)
+        ;
+
+        
+    
+    
+            var marker_0ecf162f3b69235e1c9e57a42be3e4a9 = L.marker(
+                [12.9964097, 77.7622521],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_9db8e8734ed860fa700bddda61bcfd9c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_abf2a162fb3a55619d2e35f6c60803cf = $(`<div id="html_abf2a162fb3a55619d2e35f6c60803cf" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_9db8e8734ed860fa700bddda61bcfd9c.setContent(html_abf2a162fb3a55619d2e35f6c60803cf);
+            
+        
+
+        marker_0ecf162f3b69235e1c9e57a42be3e4a9.bindPopup(popup_9db8e8734ed860fa700bddda61bcfd9c)
+        ;
+
+        
+    
+    
+            var marker_784a5225b826be950c83f429996a56fb = L.marker(
+                [12.9972544, 77.7635855],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_e17dfd842e89bc7242dfdd0732cd4e3d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ece0e64f38cf27c85cd127452091a7fb = $(`<div id="html_ece0e64f38cf27c85cd127452091a7fb" style="width: 100.0%; height: 100.0%;">Pragathi School and PU College<br/>Other</div>`)[0];
+                popup_e17dfd842e89bc7242dfdd0732cd4e3d.setContent(html_ece0e64f38cf27c85cd127452091a7fb);
+            
+        
+
+        marker_784a5225b826be950c83f429996a56fb.bindPopup(popup_e17dfd842e89bc7242dfdd0732cd4e3d)
+        ;
+
+        
+    
+    
+            var marker_4c12e54b7329195383b5ee1efbe3f737 = L.marker(
+                [12.9981809, 77.7637804],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_47cf1e046ccbf31e0b06fc978cee2a53 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_151427d0fb6b89ececdc536be370b4a7 = $(`<div id="html_151427d0fb6b89ececdc536be370b4a7" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_47cf1e046ccbf31e0b06fc978cee2a53.setContent(html_151427d0fb6b89ececdc536be370b4a7);
+            
+        
+
+        marker_4c12e54b7329195383b5ee1efbe3f737.bindPopup(popup_47cf1e046ccbf31e0b06fc978cee2a53)
+        ;
+
+        
+    
+    
+            var marker_e87d58200442db3f56ca16da1ef6abd5 = L.marker(
+                [12.9968323, 77.7613639],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_2b8d489de5cc901f9c390e404b34a733 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9885acf9ac40b6c13fce3318113c2dac = $(`<div id="html_9885acf9ac40b6c13fce3318113c2dac" style="width: 100.0%; height: 100.0%;">Whitefield Station Bike Parking<br/>Other</div>`)[0];
+                popup_2b8d489de5cc901f9c390e404b34a733.setContent(html_9885acf9ac40b6c13fce3318113c2dac);
+            
+        
+
+        marker_e87d58200442db3f56ca16da1ef6abd5.bindPopup(popup_2b8d489de5cc901f9c390e404b34a733)
+        ;
+
+        
+    
+    
+            var marker_25cfce998ed5c6c2fc2b1dfb57b0e17c = L.marker(
+                [12.9990224, 77.7655944],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_cf5d2551dbb337404a740497e0e45af0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d50f7b1d92671e7e8fa55edceefe081 = $(`<div id="html_9d50f7b1d92671e7e8fa55edceefe081" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_cf5d2551dbb337404a740497e0e45af0.setContent(html_9d50f7b1d92671e7e8fa55edceefe081);
+            
+        
+
+        marker_25cfce998ed5c6c2fc2b1dfb57b0e17c.bindPopup(popup_cf5d2551dbb337404a740497e0e45af0)
+        ;
+
+        
+    
+    
+            var marker_17c19136afce781cb461941070106e8d = L.marker(
+                [12.9948536, 77.7594422],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_1fdda489811c3bc6c213206b04ff565e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5149aea21f19b0f7b115728d598728c2 = $(`<div id="html_5149aea21f19b0f7b115728d598728c2" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_1fdda489811c3bc6c213206b04ff565e.setContent(html_5149aea21f19b0f7b115728d598728c2);
+            
+        
+
+        marker_17c19136afce781cb461941070106e8d.bindPopup(popup_1fdda489811c3bc6c213206b04ff565e)
+        ;
+
+        
+    
+    
+            var marker_ecf0b2816eb410fae3abe1a2d58774c4 = L.marker(
+                [12.9960002, 77.7610419],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_8e8735e680dcc9461c3f2e30f77aaef2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_36ec5e59f888e11b1e7530e82db91d88 = $(`<div id="html_36ec5e59f888e11b1e7530e82db91d88" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_8e8735e680dcc9461c3f2e30f77aaef2.setContent(html_36ec5e59f888e11b1e7530e82db91d88);
+            
+        
+
+        marker_ecf0b2816eb410fae3abe1a2d58774c4.bindPopup(popup_8e8735e680dcc9461c3f2e30f77aaef2)
+        ;
+
+        
+    
+    
+            var marker_eabef4a4311add5eb4de9b661d5d9b86 = L.marker(
+                [12.9960887, 77.7604428],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_eabd3e3feec3aa5a79c25d8d53ec6ae1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ead9c74dbd099b7bd5f83184271f4ae0 = $(`<div id="html_ead9c74dbd099b7bd5f83184271f4ae0" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_eabd3e3feec3aa5a79c25d8d53ec6ae1.setContent(html_ead9c74dbd099b7bd5f83184271f4ae0);
+            
+        
+
+        marker_eabef4a4311add5eb4de9b661d5d9b86.bindPopup(popup_eabd3e3feec3aa5a79c25d8d53ec6ae1)
+        ;
+
+        
+    
+    
+            var marker_062dda1c7cf5ad1238ce8b6b7a213d4d = L.marker(
+                [12.9962952, 77.7604547],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_070db25a564ded6e11c77b2f65e2a732 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2d0135575f9a7c2e68e78483b61760fc = $(`<div id="html_2d0135575f9a7c2e68e78483b61760fc" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_070db25a564ded6e11c77b2f65e2a732.setContent(html_2d0135575f9a7c2e68e78483b61760fc);
+            
+        
+
+        marker_062dda1c7cf5ad1238ce8b6b7a213d4d.bindPopup(popup_070db25a564ded6e11c77b2f65e2a732)
+        ;
+
+        
+    
+    
+            var marker_47443e851cf291e327e96bf9a11fd0c2 = L.marker(
+                [12.9963433, 77.759956],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_5e5c22a7883ea26fd16cbc17f8981ecc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_07557f4e00652672e98c7cfd050fe694 = $(`<div id="html_07557f4e00652672e98c7cfd050fe694" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_5e5c22a7883ea26fd16cbc17f8981ecc.setContent(html_07557f4e00652672e98c7cfd050fe694);
+            
+        
+
+        marker_47443e851cf291e327e96bf9a11fd0c2.bindPopup(popup_5e5c22a7883ea26fd16cbc17f8981ecc)
+        ;
+
+        
+    
+    
+            var marker_b89fb8d9d8543447dccb247f8ac3879d = L.marker(
+                [12.9974433, 77.7682807],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_d7d2894c021b534d89ea124c606e61f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41d9e8485810e2498fc6331c48de4273 = $(`<div id="html_41d9e8485810e2498fc6331c48de4273" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_d7d2894c021b534d89ea124c606e61f1.setContent(html_41d9e8485810e2498fc6331c48de4273);
+            
+        
+
+        marker_b89fb8d9d8543447dccb247f8ac3879d.bindPopup(popup_d7d2894c021b534d89ea124c606e61f1)
+        ;
+
+        
+    
+    
+            var marker_5651495e7de21c1fe816bbf470c89122 = L.marker(
+                [13.0001672, 77.7675833],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_5ef006ee45079e37f971bae7ea19d233 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d3ac304384dedb7c149ecf1c978b1f1c = $(`<div id="html_d3ac304384dedb7c149ecf1c978b1f1c" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_5ef006ee45079e37f971bae7ea19d233.setContent(html_d3ac304384dedb7c149ecf1c978b1f1c);
+            
+        
+
+        marker_5651495e7de21c1fe816bbf470c89122.bindPopup(popup_5ef006ee45079e37f971bae7ea19d233)
+        ;
+
+        
+    
+    
+            var marker_9b7ba62ee4cefa392d93bcc633c813c2 = L.marker(
+                [12.9959869, 77.7711023],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_cbb9ec3f7b9aa7c4598d780f813b41f2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d3103ede60248d9827b808694495e167 = $(`<div id="html_d3103ede60248d9827b808694495e167" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_cbb9ec3f7b9aa7c4598d780f813b41f2.setContent(html_d3103ede60248d9827b808694495e167);
+            
+        
+
+        marker_9b7ba62ee4cefa392d93bcc633c813c2.bindPopup(popup_cbb9ec3f7b9aa7c4598d780f813b41f2)
+        ;
+
+        
+    
+    
+            var marker_36b05f32ebb0346cc77383d1975ebe26 = L.marker(
+                [12.9953322, 77.7716455],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_ed3e224ad61fbb3079e818d6e6ccce16 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ddc555f16f3c131774f266c0cedd3a9c = $(`<div id="html_ddc555f16f3c131774f266c0cedd3a9c" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_ed3e224ad61fbb3079e818d6e6ccce16.setContent(html_ddc555f16f3c131774f266c0cedd3a9c);
+            
+        
+
+        marker_36b05f32ebb0346cc77383d1975ebe26.bindPopup(popup_ed3e224ad61fbb3079e818d6e6ccce16)
+        ;
+
+        
+    
+    
+            var marker_dcbb3baff0dd03d1e5d465ad4b95b2cd = L.marker(
+                [12.9975788, 77.7683279],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_093d5c57e485cf0146510bd3fc83a46f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bcf9c8a5480a70f0ada173c2d754cdd2 = $(`<div id="html_bcf9c8a5480a70f0ada173c2d754cdd2" style="width: 100.0%; height: 100.0%;">Sri Kashi Vishweshwara Swamy Temple<br/>Other</div>`)[0];
+                popup_093d5c57e485cf0146510bd3fc83a46f.setContent(html_bcf9c8a5480a70f0ada173c2d754cdd2);
+            
+        
+
+        marker_dcbb3baff0dd03d1e5d465ad4b95b2cd.bindPopup(popup_093d5c57e485cf0146510bd3fc83a46f)
+        ;
+
+        
+    
+    
+            var marker_d4bbedd772da769ec00883e2139e6a93 = L.marker(
+                [12.9965939, 77.7675712],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_6389ca3bd137475cd56491f230475174 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2666cee9a21119bc8c17e5f73c45be1f = $(`<div id="html_2666cee9a21119bc8c17e5f73c45be1f" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_6389ca3bd137475cd56491f230475174.setContent(html_2666cee9a21119bc8c17e5f73c45be1f);
+            
+        
+
+        marker_d4bbedd772da769ec00883e2139e6a93.bindPopup(popup_6389ca3bd137475cd56491f230475174)
+        ;
+
+        
+    
+    
+            var marker_97e93f2fef1ef469b2e005bc95c3a8a7 = L.marker(
+                [12.982522, 77.7605253],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_1700f7136f846a734ec68f1367c036b3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dc20912314d876fe0a168b4fc56328c8 = $(`<div id="html_dc20912314d876fe0a168b4fc56328c8" style="width: 100.0%; height: 100.0%;">Vallasiddi Vinayaka Temple, Chansandra<br/>Other</div>`)[0];
+                popup_1700f7136f846a734ec68f1367c036b3.setContent(html_dc20912314d876fe0a168b4fc56328c8);
+            
+        
+
+        marker_97e93f2fef1ef469b2e005bc95c3a8a7.bindPopup(popup_1700f7136f846a734ec68f1367c036b3)
+        ;
+
+        
+    
+    
+            var marker_749c26075c7acd7deefa431df0653f0d = L.marker(
+                [12.9828174, 77.7634471],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_5ac63a5099f8701ecf652c2693e1424f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c7529c8ff1a6c40714dad90e64811920 = $(`<div id="html_c7529c8ff1a6c40714dad90e64811920" style="width: 100.0%; height: 100.0%;">Om Sai Punjabi Dhaba<br/>Food & Grocery</div>`)[0];
+                popup_5ac63a5099f8701ecf652c2693e1424f.setContent(html_c7529c8ff1a6c40714dad90e64811920);
+            
+        
+
+        marker_749c26075c7acd7deefa431df0653f0d.bindPopup(popup_5ac63a5099f8701ecf652c2693e1424f)
+        ;
+
+        
+    
+    
+            var marker_ea041e7c57b14e26ecc2835b1e094ae2 = L.marker(
+                [12.9824941, 77.7593057],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_bbc4f58992bb5b8fe1b8a7efea6c62d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd40548d751b66e43e46c9a44b4baca8 = $(`<div id="html_bd40548d751b66e43e46c9a44b4baca8" style="width: 100.0%; height: 100.0%;">Raghuvanshi Home Mart<br/>Other</div>`)[0];
+                popup_bbc4f58992bb5b8fe1b8a7efea6c62d5.setContent(html_bd40548d751b66e43e46c9a44b4baca8);
+            
+        
+
+        marker_ea041e7c57b14e26ecc2835b1e094ae2.bindPopup(popup_bbc4f58992bb5b8fe1b8a7efea6c62d5)
+        ;
+
+        
+    
+    
+            var marker_6c32e3f08e6c31b093f4597f04944102 = L.marker(
+                [12.9849166, 77.7627604],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_9d9fc0f0d0f459de1c8703def08548c8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_643cbf0b14835b54e9a1cce60f42f58c = $(`<div id="html_643cbf0b14835b54e9a1cce60f42f58c" style="width: 100.0%; height: 100.0%;">M V Jayaram College of Engineering<br/>Other</div>`)[0];
+                popup_9d9fc0f0d0f459de1c8703def08548c8.setContent(html_643cbf0b14835b54e9a1cce60f42f58c);
+            
+        
+
+        marker_6c32e3f08e6c31b093f4597f04944102.bindPopup(popup_9d9fc0f0d0f459de1c8703def08548c8)
+        ;
+
+        
+    
+    
+            var marker_d2987aa707516ac24f07f0f4c33118fe = L.marker(
+                [12.982433, 77.7593136],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_6d1ef091f095f2199ca00c109603d87f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9cfd1555c06e64df5d5b3253f7706cd1 = $(`<div id="html_9cfd1555c06e64df5d5b3253f7706cd1" style="width: 100.0%; height: 100.0%;">Raghuvanshi Home Mart<br/>Other</div>`)[0];
+                popup_6d1ef091f095f2199ca00c109603d87f.setContent(html_9cfd1555c06e64df5d5b3253f7706cd1);
+            
+        
+
+        marker_d2987aa707516ac24f07f0f4c33118fe.bindPopup(popup_6d1ef091f095f2199ca00c109603d87f)
+        ;
+
+        
+    
+    
+            var marker_8d05475037e322e214d5853d47a1a6e0 = L.marker(
+                [12.9977711, 77.7548105],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_ecef65eed66770e7959d4611bcae6197 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7a42f75ab895ed9d624f85d448608aae = $(`<div id="html_7a42f75ab895ed9d624f85d448608aae" style="width: 100.0%; height: 100.0%;">Sky Diagnostic Centre kumbena agrahara<br/>Healthcare & Wellness</div>`)[0];
+                popup_ecef65eed66770e7959d4611bcae6197.setContent(html_7a42f75ab895ed9d624f85d448608aae);
+            
+        
+
+        marker_8d05475037e322e214d5853d47a1a6e0.bindPopup(popup_ecef65eed66770e7959d4611bcae6197)
+        ;
+
+        
+    
+    
+            var marker_7083ab3448d2e475496a6dc1a88eff7d = L.marker(
+                [12.9928925, 77.7530873],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_2d940857bed197b1ee3d6b43c7420f43 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c3e9616dfa2b38e31286c2af59a58134 = $(`<div id="html_c3e9616dfa2b38e31286c2af59a58134" style="width: 100.0%; height: 100.0%;">Seven Seas Seafood Restaurant<br/>Food & Grocery</div>`)[0];
+                popup_2d940857bed197b1ee3d6b43c7420f43.setContent(html_c3e9616dfa2b38e31286c2af59a58134);
+            
+        
+
+        marker_7083ab3448d2e475496a6dc1a88eff7d.bindPopup(popup_2d940857bed197b1ee3d6b43c7420f43)
+        ;
+
+        
+    
+    
+            var marker_263d78793370c57266324bb22cc44d05 = L.marker(
+                [12.9987103, 77.7534601],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_a08e223e7c6a57e5c028e76211c24875 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_de06f73515d811fae7b054e08cd5f2bc = $(`<div id="html_de06f73515d811fae7b054e08cd5f2bc" style="width: 100.0%; height: 100.0%;">Government High School & Junior College,Belatur Colony<br/>Other</div>`)[0];
+                popup_a08e223e7c6a57e5c028e76211c24875.setContent(html_de06f73515d811fae7b054e08cd5f2bc);
+            
+        
+
+        marker_263d78793370c57266324bb22cc44d05.bindPopup(popup_a08e223e7c6a57e5c028e76211c24875)
+        ;
+
+        
+    
+    
+            var marker_aa322ba231d0ff633720d876a1db02fd = L.marker(
+                [12.9979601, 77.7549005],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_df258ba8f859afcaf1abfdd1e5a5c3d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_850a2d3e75d961f791be3b5fa717439a = $(`<div id="html_850a2d3e75d961f791be3b5fa717439a" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_df258ba8f859afcaf1abfdd1e5a5c3d4.setContent(html_850a2d3e75d961f791be3b5fa717439a);
+            
+        
+
+        marker_aa322ba231d0ff633720d876a1db02fd.bindPopup(popup_df258ba8f859afcaf1abfdd1e5a5c3d4)
+        ;
+
+        
+    
+    
+            var marker_51c24df37757c1cab965e5182af9c1f7 = L.marker(
+                [13.0084769, 77.7586837],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_1629a1f71601aac6f5784cca7907ce6f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ba1d3b91be19c17596c323ec45222a74 = $(`<div id="html_ba1d3b91be19c17596c323ec45222a74" style="width: 100.0%; height: 100.0%;">Subway<br/>Food & Grocery</div>`)[0];
+                popup_1629a1f71601aac6f5784cca7907ce6f.setContent(html_ba1d3b91be19c17596c323ec45222a74);
+            
+        
+
+        marker_51c24df37757c1cab965e5182af9c1f7.bindPopup(popup_1629a1f71601aac6f5784cca7907ce6f)
+        ;
+
+        
+    
+    
+            var marker_07c515a388e171fd61424017fae65683 = L.marker(
+                [13.0031746, 77.757283],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_ff8bb8699c10180d70172a26c3a6cb26 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9800b9ed71eac6cf1b480e0086ea580b = $(`<div id="html_9800b9ed71eac6cf1b480e0086ea580b" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_ff8bb8699c10180d70172a26c3a6cb26.setContent(html_9800b9ed71eac6cf1b480e0086ea580b);
+            
+        
+
+        marker_07c515a388e171fd61424017fae65683.bindPopup(popup_ff8bb8699c10180d70172a26c3a6cb26)
+        ;
+
+        
+    
+    
+            var marker_0b001b23b99b0b6abf0e88ddf811d746 = L.marker(
+                [13.0058128, 77.7567846],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_8fe29ced3443437b7e11a05fe38c9a87 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_49766036ed7c1467ee5ffc92dcdf085c = $(`<div id="html_49766036ed7c1467ee5ffc92dcdf085c" style="width: 100.0%; height: 100.0%;">Aiswarya Malayali Hotel<br/>Food & Grocery</div>`)[0];
+                popup_8fe29ced3443437b7e11a05fe38c9a87.setContent(html_49766036ed7c1467ee5ffc92dcdf085c);
+            
+        
+
+        marker_0b001b23b99b0b6abf0e88ddf811d746.bindPopup(popup_8fe29ced3443437b7e11a05fe38c9a87)
+        ;
+
+        
+    
+    
+            var marker_a5f5d173eda60bb59c73fb9de929a0ec = L.marker(
+                [13.0043776, 77.7570407],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_ff8a0ee5f56a5675f9db4fc245f4d7cf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b28212cabe97056b05960772e8e6d19 = $(`<div id="html_1b28212cabe97056b05960772e8e6d19" style="width: 100.0%; height: 100.0%;">Mayura<br/>Food & Grocery</div>`)[0];
+                popup_ff8a0ee5f56a5675f9db4fc245f4d7cf.setContent(html_1b28212cabe97056b05960772e8e6d19);
+            
+        
+
+        marker_a5f5d173eda60bb59c73fb9de929a0ec.bindPopup(popup_ff8a0ee5f56a5675f9db4fc245f4d7cf)
+        ;
+
+        
+    
+    
+            var marker_a792e178cd6f0ae77509cb2447e4a9ee = L.marker(
+                [13.0073839, 77.7579441],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_fce2e6938c249f948fd8cbefd5315dd9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_370903fcd6b3538238bc9993160e3519 = $(`<div id="html_370903fcd6b3538238bc9993160e3519" style="width: 100.0%; height: 100.0%;">Delhi Mahal Restaurant<br/>Food & Grocery</div>`)[0];
+                popup_fce2e6938c249f948fd8cbefd5315dd9.setContent(html_370903fcd6b3538238bc9993160e3519);
+            
+        
+
+        marker_a792e178cd6f0ae77509cb2447e4a9ee.bindPopup(popup_fce2e6938c249f948fd8cbefd5315dd9)
+        ;
+
+        
+    
+    
+            var marker_baa2ee9319139c80b809da64f8f9cc61 = L.marker(
+                [13.0082033, 77.7572551],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_b8c05ba61b1b4ffaee35200feeef2c5b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e03b09ef09d3c733d3c557e6cab2a545 = $(`<div id="html_e03b09ef09d3c733d3c557e6cab2a545" style="width: 100.0%; height: 100.0%;">Nationwide Kadugodi Clinic<br/>Healthcare & Wellness</div>`)[0];
+                popup_b8c05ba61b1b4ffaee35200feeef2c5b.setContent(html_e03b09ef09d3c733d3c557e6cab2a545);
+            
+        
+
+        marker_baa2ee9319139c80b809da64f8f9cc61.bindPopup(popup_b8c05ba61b1b4ffaee35200feeef2c5b)
+        ;
+
+        
+    
+    
+            var marker_65b1d0ad3057e8e0557ee051be308ba8 = L.marker(
+                [13.0028637, 77.7569157],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_2072a1ce018a3b71e666b12cdac9df7a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ed8fbae02cf12c96ff09efb3ac5ea4f4 = $(`<div id="html_ed8fbae02cf12c96ff09efb3ac5ea4f4" style="width: 100.0%; height: 100.0%;">Telerad RXDX Kadugodi<br/>Healthcare & Wellness</div>`)[0];
+                popup_2072a1ce018a3b71e666b12cdac9df7a.setContent(html_ed8fbae02cf12c96ff09efb3ac5ea4f4);
+            
+        
+
+        marker_65b1d0ad3057e8e0557ee051be308ba8.bindPopup(popup_2072a1ce018a3b71e666b12cdac9df7a)
+        ;
+
+        
+    
+    
+            var marker_ba271fc6ae531ec43e2094a5887825cc = L.marker(
+                [13.0060923, 77.756807],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_5b44724c4843ddc892321b45cfcc03e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_27d212ad1fa95ac40a8c112f233ddcf5 = $(`<div id="html_27d212ad1fa95ac40a8c112f233ddcf5" style="width: 100.0%; height: 100.0%;">Reliance Digital<br/>Technology</div>`)[0];
+                popup_5b44724c4843ddc892321b45cfcc03e8.setContent(html_27d212ad1fa95ac40a8c112f233ddcf5);
+            
+        
+
+        marker_ba271fc6ae531ec43e2094a5887825cc.bindPopup(popup_5b44724c4843ddc892321b45cfcc03e8)
+        ;
+
+        
+    
+    
+            var marker_f95ba78beb2f9631c474e86ec116e736 = L.marker(
+                [13.0086507, 77.7588002],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_3ee9e81bf5c45c14368c22713b04a009 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_53eab884302ad9834375a61c54e55a4d = $(`<div id="html_53eab884302ad9834375a61c54e55a4d" style="width: 100.0%; height: 100.0%;">Pizza Hut<br/>Food & Grocery</div>`)[0];
+                popup_3ee9e81bf5c45c14368c22713b04a009.setContent(html_53eab884302ad9834375a61c54e55a4d);
+            
+        
+
+        marker_f95ba78beb2f9631c474e86ec116e736.bindPopup(popup_3ee9e81bf5c45c14368c22713b04a009)
+        ;
+
+        
+    
+    
+            var marker_54116a0111ff0a1e10d381c71da3b249 = L.marker(
+                [13.0003789, 77.756831],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_c879deeaadeedbe1289fbc694738574a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e689d516974509a13c96d0ba38548f65 = $(`<div id="html_e689d516974509a13c96d0ba38548f65" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_c879deeaadeedbe1289fbc694738574a.setContent(html_e689d516974509a13c96d0ba38548f65);
+            
+        
+
+        marker_54116a0111ff0a1e10d381c71da3b249.bindPopup(popup_c879deeaadeedbe1289fbc694738574a)
+        ;
+
+        
+    
+    
+            var marker_99b53ed95946830d0e2fb9197563e398 = L.marker(
+                [13.0012289, 77.7566908],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_08465f2bb03be7df88187705deaa2b95 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_061057fab853a3b5c0440712598919e0 = $(`<div id="html_061057fab853a3b5c0440712598919e0" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_08465f2bb03be7df88187705deaa2b95.setContent(html_061057fab853a3b5c0440712598919e0);
+            
+        
+
+        marker_99b53ed95946830d0e2fb9197563e398.bindPopup(popup_08465f2bb03be7df88187705deaa2b95)
+        ;
+
+        
+    
+    
+            var marker_28834f3410ddcbb3aceb51571e8bc87d = L.marker(
+                [13.0091404, 77.7590705],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_40eb3d3844fbb363e16d6ba3842b5765 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d3662f59f84a0ce9f1242fa3a03f722c = $(`<div id="html_d3662f59f84a0ce9f1242fa3a03f722c" style="width: 100.0%; height: 100.0%;">Miracle Hospital<br/>Healthcare & Wellness</div>`)[0];
+                popup_40eb3d3844fbb363e16d6ba3842b5765.setContent(html_d3662f59f84a0ce9f1242fa3a03f722c);
+            
+        
+
+        marker_28834f3410ddcbb3aceb51571e8bc87d.bindPopup(popup_40eb3d3844fbb363e16d6ba3842b5765)
+        ;
+
+        
+    
+    
+            var marker_32fe89389690b434a67eab58e7ba1d7d = L.marker(
+                [13.0079487, 77.7613213],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_695e4889934b133113d5281c80c850a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_08634785e90d9be4ced9e232c5b01877 = $(`<div id="html_08634785e90d9be4ced9e232c5b01877" style="width: 100.0%; height: 100.0%;"><br/>Other</div>`)[0];
+                popup_695e4889934b133113d5281c80c850a4.setContent(html_08634785e90d9be4ced9e232c5b01877);
+            
+        
+
+        marker_32fe89389690b434a67eab58e7ba1d7d.bindPopup(popup_695e4889934b133113d5281c80c850a4)
+        ;
+
+        
+    
+    
+            var marker_a5eabf56824f7fccf1fbaff4ca3368ce = L.marker(
+                [13.0070221, 77.7602931],
+                {
+}
+            ).addTo(marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232);
+        
+    
+        var popup_9fcd734e50c9382314e3d2762925f0b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f41ecf6caecfb9723621e92656590c8b = $(`<div id="html_f41ecf6caecfb9723621e92656590c8b" style="width: 100.0%; height: 100.0%;">Valistus International School<br/>Other</div>`)[0];
+                popup_9fcd734e50c9382314e3d2762925f0b0.setContent(html_f41ecf6caecfb9723621e92656590c8b);
+            
+        
+
+        marker_a5eabf56824f7fccf1fbaff4ca3368ce.bindPopup(popup_9fcd734e50c9382314e3d2762925f0b0)
+        ;
+
+        
+    
+    
+            marker_cluster_c9dccfaa5f6e0c0580cdcbf2850a7232.addTo(map_7939f501992cc0d8936dc04c4177bf96);
+        
+    
+            var heat_map_da4aafe036fe075f801cd2f4ec9d0adb = L.heatLayer(
+                [[12.9968841, 77.7612995], [12.995384, 77.7574684], [12.9964249, 77.7649169], [12.9992982, 77.7575636], [12.9967611, 77.7591252], [12.9995492, 77.7571949], [12.9957425, 77.7578469], [12.9954341, 77.7577583], [12.9958157, 77.757871], [12.995834, 77.7576041], [12.9965828, 77.7615631], [12.9961855, 77.7611339], [12.9948827, 77.7592215], [12.9953218, 77.7588111], [12.9954946, 77.7599158], [12.9960381, 77.760664], [12.9962277, 77.7606531], [12.9964327, 77.7615764], [12.9962659, 77.7606401], [12.996264, 77.7606657], [12.9963127, 77.7601258], [12.9957008, 77.7585103], [12.9956989, 77.7585204], [12.9983305, 77.758957], [13.0012666, 77.7595963], [12.9942469, 77.7571802], [12.9968035, 77.7616172], [12.9977877, 77.7640062], [12.9946396, 77.7586587], [12.9963482, 77.7641548], [12.9964097, 77.7622521], [12.9972544, 77.7635855], [12.9981809, 77.7637804], [12.9968323, 77.7613639], [12.9990224, 77.7655944], [12.9948536, 77.7594422], [12.9960002, 77.7610419], [12.9960887, 77.7604428], [12.9962952, 77.7604547], [12.9963433, 77.759956], [12.9974433, 77.7682807], [13.0001672, 77.7675833], [12.9959869, 77.7711023], [12.9953322, 77.7716455], [12.9975788, 77.7683279], [12.9965939, 77.7675712], [12.982522, 77.7605253], [12.9828174, 77.7634471], [12.9824941, 77.7593057], [12.9849166, 77.7627604], [12.982433, 77.7593136], [12.9977711, 77.7548105], [12.9928925, 77.7530873], [12.9987103, 77.7534601], [12.9979601, 77.7549005], [13.0084769, 77.7586837], [13.0031746, 77.757283], [13.0058128, 77.7567846], [13.0043776, 77.7570407], [13.0073839, 77.7579441], [13.0082033, 77.7572551], [13.0028637, 77.7569157], [13.0060923, 77.756807], [13.0086507, 77.7588002], [13.0003789, 77.756831], [13.0012289, 77.7566908], [13.0091404, 77.7590705], [13.0079487, 77.7613213], [13.0070221, 77.7602931]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 12,
+  "blur": 15,
+}
+            );
+        
+    
+            heat_map_da4aafe036fe075f801cd2f4ec9d0adb.addTo(map_7939f501992cc0d8936dc04c4177bf96);
+        
+</script>
+</html>
